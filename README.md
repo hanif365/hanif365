@@ -11,7 +11,7 @@
 
 - 🌱 I’m currently exploring **Generative AI**
 
-- 👨‍💻 All of my projects are available at [https://hanif.netlify.app](https://hanif.netlify.app)
+- 👨‍💻 All of my projects are available at [https://abuhanif-portfolio.vercel.app](https://abuhanif-portfolio.vercel.app)
 
 - 📝 I regularly write articles on [https://abuhanif-cse3.medium.com](https://abuhanif-cse3.medium.com)
 
