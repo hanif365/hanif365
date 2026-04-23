@@ -4,7 +4,7 @@
 
 # Md. Abu Hanif
 
-### Full-Stack Developer · AI Enthusiast
+### Software Engineer · Full-Stack Developer · AI Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-abuhanif--portfolio.vercel.app-0e75b6?style=for-the-badge&labelColor=0a0a0a)](https://abuhanif-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/📧_Email-abuhanif.cse3@gmail.com-red?style=for-the-badge&labelColor=0a0a0a)](mailto:abuhanif.cse3@gmail.com)
