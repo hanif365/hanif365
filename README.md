@@ -81,7 +81,7 @@ I'm a **Software Engineer (L2)** at Skyline Digital Solutions, Dhaka. I speciali
     <td width="60px" align="center">🏢</td>
     <td>
       <strong>Software Engineer L2</strong> &nbsp;·&nbsp; Skyline Digital Solutions<br/>
-      <sub>📅 Mar 2025 – Present &nbsp;·&nbsp; 1 year 1 month &nbsp;|&nbsp; 📍 Dhaka, Bangladesh &nbsp;·&nbsp; Hybrid · Full-time</sub><br/><br/>
+      <sub>📅 Mar 2025 – June 2026 &nbsp;·&nbsp; 1 year 4 month &nbsp;|&nbsp; 📍 Dhaka, Bangladesh &nbsp;·&nbsp; Hybrid · Full-time</sub><br/><br/>
       Developed a comprehensive political party management platform to streamline committee creation, nominations, elections, and result publication, ensuring transparency and efficiency. The system also incorporated social engagement features and a public complaints module for real-time communication.<br/><br/>
       <details>
       <summary><strong>Key Responsibilities</strong></summary>
