@@ -115,7 +115,7 @@ I'm a **Software Engineer (L2)** at Skyline Digital Solutions, Dhaka. I speciali
   <tr>
     <td width="60px" align="center">🌐</td>
     <td>
-      <strong>React Developer (Remote Position)</strong> &nbsp;·&nbsp; Mintdropz, USA<br/>
+      <strong>React Developer</strong> &nbsp;·&nbsp; Mintdropz<br/>
       <sub>📅 Apr 2022 – Jun 2023 &nbsp;·&nbsp; 1 year 2 months &nbsp;|&nbsp; 📍 San Francisco, CA, USA &nbsp;·&nbsp; Remote · Full-time</sub><br/><br/>
       Built a modern NFT marketplace with an intuitive UI and seamless blockchain integration, enabling users to mint, buy, and sell NFTs by integrating multiple cryptocurrency wallets across various blockchain networks.<br/><br/>
       <details>
